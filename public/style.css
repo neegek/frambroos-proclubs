@@ -1742,3 +1742,13 @@ html, body { overflow-x: clip; overscroll-behavior-x: none; }
 .medal-count { display: inline-flex; align-items: center; gap: 3px; font: 600 12px/1 var(--num-font); color: var(--ink-2); }
 .medal-count .rank-dot { width: 18px; height: 18px; font-size: 10px; }
 .medal-count.none { opacity: 0.45; }
+
+/* ---------- krant-export (press.js) ---------- */
+.ss-press-wrap { margin-left: auto; margin-right: -8px; }
+.press-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.press-btn { min-height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid var(--border-strong); background: var(--surface); color: var(--ink); font: inherit; font-weight: 600; cursor: pointer; }
+.press-btn.primary { background: var(--brand); border-color: transparent; color: var(--brand-ink); }
+.press-photos { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 6px; font-size: 13px; }
+.press-photos li { display: grid; gap: 1px; padding: 8px 10px; border-radius: 10px; background: var(--surface-2); font-family: var(--num-font); font-size: 12.5px; }
+.press-photos small { font-family: inherit; font-size: 12px; color: var(--muted); font-family: system-ui, sans-serif; }
+.press-text { width: 100%; box-sizing: border-box; min-height: 220px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--border-strong); background: var(--surface); color: var(--ink); font: 12.5px/1.45 var(--num-font); resize: vertical; }

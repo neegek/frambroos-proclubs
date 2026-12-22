@@ -678,6 +678,33 @@ zonder woorden: conversie *5 / 10* (goals / schoten), passes *gelukt / pogingen*
   (de app waarin je deelt zet hem bij de afbeelding), onderaan de afbeelding staat dat adres, en *Link kopiëren* zet
   het op het klembord. Een korte melding bevestigt het kopiëren; daaronder de **wedstrijden als scrollbare rij kaartjes** (een tik
   opent de wedstrijd). Geen anekdote als tekst: die bepaalt alleen het thema van de quote.
+**Krant-export** (Jamal, 22 december 2026; `public/press.js`): naast de deelknop een tweede ronde knop met een
+krant-icoon. Die opent een scherm voor een teamgenoot die van de avond een **hele krant** laat maken in ChatGPT: één
+prompt plus de foto's van de avond. Knoppen: *Delen* (op telefoon gaan prompt en foto's samen naar de gekozen app,
+bijvoorbeeld ChatGPT), *Prompt kopiëren* en *Foto's downloaden*; de prompt staat er ook leesbaar in. Wat erin zit:
+- **Opdracht**: de krant *De Frambroos Courant* met voorpagina (kop, openingsstuk, foto van de ster), de ster van de
+  avond (profiel en een interview in de eigen stem, met de quote), per wedstrijd een kort verslag, een kader met
+  records en mijlpalen, rapportcijfers (de EA-rating) en een column. Opgemaakt als echte krantenpagina's met de foto's.
+  **Geen cijfers verzinnen**: alleen wat in de prompt staat; wat we niet weten (minuten, hoe een goal viel) mag de
+  krant kleuren, maar zonder getallen.
+- **De avond**: datum, W-G-V, goals voor en tegen, aantal wedstrijden, onze skill rating en divisie.
+- **Per wedstrijd** (de highlights): tijd, soort, tegenstander met sterkte (sterker, gelijkwaardig, zwakker; §9a) en
+  aantal mensen, uitslag, wie scoorde en gaf assists (met aantallen), goals van AI of eigen doelpunten, man of the
+  match, beste rating, de nul gehouden.
+- **De ster van de avond** (`bestOfNight`, dezelfde rangorde als overal) met rating, goals, assists, man of the match
+  en de quote van de avond; daarna de rangorde van iedereen.
+- **Records** (sinds we bijhouden, 13 oktober 2026; alleen als deze avond er een breekt of evenaart): meeste goals van
+  één speler in een wedstrijd, hoogste rating in een wedstrijd, grootste zege, meeste goals in een wedstrijd, en per
+  avond meeste zeges, meeste goals, meeste goals of assists van één speler en de langste reeks zeges. Ook
+  dieptepunten (zwaarste nederlaag, meeste tegengoals op een avond) als die deze avond vallen. Pas vanaf de vierde avond: daarvoor is alles een record.
+- **Mijlpalen** (carrière bij de club volgens EA): elke 100 goals, assists en wedstrijden en elke 25 keer man of the
+  match die tijdens deze avond werd gehaald; voor de club elke 100 goals en zeges. De stand na de avond = het totaal
+  van EA nu min wat er daarna in gevolgde wedstrijden bij kwam.
+- **Personages**: per speler van die avond de pro-naam, achtergrond en stem uit `personas.js`, zodat de krant in
+  karakter schrijft (het zeldzame extraatje van Petra Selie niet).
+- **Foto's**: de deelafbeelding van de avond, en de foto's van de ster en de top drie (de vormfoto bij *in vorm*);
+  de prompt noemt ze bij bestandsnaam.
+
 De radar eronder vertelt **hoe we speelden**; geen cijfers dubbel. De top drie staat op rating over deze avond.
 **Deelkaart** (afbeelding van 1080 breed, zo hoog als nodig; sinds 1 november 2026): in de stijl van de kop. Boven
 het stadion met de dag en de uitslag (W-G-V, Goals, Tegen); dan de **beste speler van de avond** met het kaartje (plek,

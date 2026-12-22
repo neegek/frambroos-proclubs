@@ -135,6 +135,7 @@ alleen in Cloudflare.
   Rechtsboven in de kop van de nieuwste sessie, op de plek van *volgende sessie*, de vasthoudknop (`packHoldBtn` in
   `public/pack.js`): 0,7 s ingedrukt houden speelt de reveal, ook tijdens de avond. Geopend is geopend: daarna is de sessie open en werkt
   alles bij; dicht is alleen bezig én nog niet geopend (`sessionSealed(s)`).
+- Krant-export (coach-logica §9a): op de sessiepagina naast de deelknop een krant-knop (`openPress` in `public/press.js`): een prompt voor ChatGPT met uitslagen, highlights per wedstrijd, de ster, records en mijlpalen en de personages, plus de foto's van de avond (delen, kopiëren of downloaden). Geen verzonnen cijfers; interne schrijfregels uit `personas.js` gaan er niet in.
 - Biografie per speler: `bio` in `public/personas.js` (Jamal levert de tekst; verhaal, feiten, quotes en stem
   bouwen erop), op de spelerspagina als ingeklapt kaartje onder de spelerskaart.
 - Verbanden: eerst toetsen volgens coach-logica §9e (per mens, wij min zij, gecorrigeerd voor sterkte en mensen,

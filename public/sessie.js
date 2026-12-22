@@ -414,6 +414,9 @@ $('#axes-btn')?.addEventListener('click', () => {
 });
 $('#axes-dialog').addEventListener('click', e => { if (e.target === e.currentTarget || e.target.closest('.rd-close')) e.currentTarget.close(); });
 $('#player-dialog').addEventListener('click', e => { if (e.target === e.currentTarget || e.target.closest('.rd-close')) e.currentTarget.close(); });
+// Krant van de avond (press.js): de prompt en de foto's voor ChatGPT.
+$('#s-press')?.addEventListener('click', () => { const s = sessions.find(x => x.id === SESSION_ID); if (s && SHARE) openPress(s); });
+$('#press-dialog').addEventListener('click', e => { if (e.target === e.currentTarget || e.target.closest('.rd-close')) e.currentTarget.close(); });
 
 onWidthChange(() => DATA && render());
 addEventListener('pack-closed', () => DATA && render()); // vroeg geopend: meteen de hele sessie
